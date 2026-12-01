@@ -1,0 +1,36 @@
+name: zektra
+description: SGU Attendance - تسجيل حضور الدكاترة
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  connectivity_plus: ^6.0.5
+  shared_preferences: ^2.3.2
+  geolocator: ^14.0.0
+
+dev_dependencies:
+  flutter_native_splash: ^2.4.1 
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/university_logo.png
+
+# Splash الأصلي (قبل ما Flutter يشتغل) - بنفس لون الـ Splash المتحرك
+flutter_native_splash:
+  color: "#1A237E"
+  android_12:
+    color: "#1A237E"
+
+flutter_launcher_icons:
+  android: true 
+  ios: true
+  image_path: "assets/logo.png"
+  min_sdk_android: 21
